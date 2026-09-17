@@ -2,7 +2,7 @@ python-Levenshtein
 fast-autocomplete[levenshtein]
 aiohttp
 redis
-sanic==21.12.2
+sanic==24.12.1
 sanic_session
 sendgrid
 bcrypt
